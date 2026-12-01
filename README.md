@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm a Data Analyst
 
-<!--
-**Vinilad64/Vinilad64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | MIS Executive | B.Tech IT
 
-Here are some ideas to get you started:
+I enjoy transforming raw data into meaningful insights using data analytics and visualization tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- **Excel:** Data Cleaning, PivotTables, Formulas, Reporting
+- **SQL:** MySQL, Joins, Aggregations, Subqueries
+- **Power BI:** DAX, Data Modeling, Interactive Dashboards
+- **Python:** Pandas, NumPy, Matplotlib, Data Analysis
+
+## Featured Projects
+
+### 1. Manufacturing Production & Quality Analytics
+End-to-end analytics project using Excel, SQL, Power BI, and Python.
+
+[View Project on GitHub](https://github.com/Vinilad64/manufacturing-production-quality-analytics)
+
+### 2. Superstore Sales Analysis
+Power BI retail sales dashboard.
+
+[View Project on GitHub](https://github.com/Vinilad64/superstore-powerbi-dashboard)
+
+## Career Interests
+
+- Data Analyst
+- MIS Executive
+- Business Intelligence Analyst
+- Reporting Analyst
+
+## Connect With Me
+
+- GitHub: https://github.com/Vinilad64
+

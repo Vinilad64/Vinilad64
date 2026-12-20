@@ -33,6 +33,10 @@ End-to-end FinOps analytics project demonstrating cloud cost analysis, budget mo
 - MIS Executive
 - Business Intelligence Analyst
 - Reporting Analyst
+- FinOps
+- Cloud Cost Analyst
+- Product Analyst
+- Financial Analyst
 
 ## Connect With Me
 

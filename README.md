@@ -23,6 +23,10 @@ Power BI retail sales dashboard.
 
 [View Project on GitHub](https://github.com/Vinilad64/superstore-powerbi-dashboard)
 
+**3. CloudSpend-IQ**
+End-to-end FinOps analytics project demonstrating cloud cost analysis, budget monitoring, resource utilization, SQL, Python, MySQL and Power BI dashboard development.
+
+[View Project on GitHub](https://github.com/Vinilad64/CloudSpend-IQ.git)
 ## Career Interests
 
 - Data Analyst
